@@ -1,0 +1,579 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Блеск — клининг и уборка помещений</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="topnav" data-od-id="topnav">
+    <div class="container topnav-inner">
+      <a class="logo" href="#top" data-od-id="logo">
+        <svg class="logo-mark" viewBox="0 0 32 32" aria-hidden="true">
+          <path fill="currentColor" d="M16 2.5 18.2 13.8 29.5 16 18.2 18.2 16 29.5 13.8 18.2 2.5 16l11.3-2.2z"/>
+          <circle cx="16" cy="16" r="3.2" fill="var(--primary, #cc785c)"/>
+        </svg>
+        Блеск
+      </a>
+      <nav class="nav-links" aria-label="Основное меню" data-od-id="nav-links">
+        <a href="#calc">Расчёт</a>
+        <a href="#types">Услуги</a>
+        <a href="#prices">Цены</a>
+        <a href="#portfolio">Работы</a>
+        <a href="#faq">FAQ</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+      <div class="topnav-actions">
+        <a class="phone" href="tel:+74951234567" data-od-id="header-phone">+7 (495) 123-45-67</a>
+        <button type="button" class="btn btn-primary" data-open-modal="callback" data-od-id="header-callback">Заказать звонок</button>
+        <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="mobile-nav" data-od-id="nav-toggle" aria-label="Открыть меню">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+    <div class="nav-drawer" id="mobile-nav" data-od-id="mobile-nav" hidden>
+      <a href="#calc">Расчёт</a>
+      <a href="#types">Услуги</a>
+      <a href="#prices">Цены</a>
+      <a href="#works">Как работаем</a>
+      <a href="#portfolio">Портфолио</a>
+      <a href="#reviews">Отзывы</a>
+      <a href="#faq">FAQ</a>
+      <a href="#contacts">Контакты</a>
+      <a href="tel:+74951234567">+7 (495) 123-45-67</a>
+    </div>
+  </header>
+
+  <main id="content">
+    <section class="hero-band" id="top" data-od-id="hero">
+      <div class="container hero-layout">
+        <div>
+          <h1 data-od-id="hero-title">Клининг квартир и офисов с прозрачной сметой</h1>
+          <p class="lead" data-od-id="hero-lead">Регулярная и генеральная уборка, мойка окон и фасадов, химчистка мебели. Свои средства, договор и контроль качества на каждом объекте.</p>
+          <ul class="hero-perks" data-od-id="hero-perks">
+            <li>Выезд в день заявки</li>
+            <li>Фиксированная цена до старта</li>
+            <li>Безопасная химия для дома</li>
+          </ul>
+        </div>
+
+        <div class="calc-card" id="calc" data-od-id="calculator">
+          <h2>Калькулятор стоимости</h2>
+          <div class="stack">
+            <div class="field">
+              <label id="label-room">Тип помещения</label>
+              <div class="seg" role="group" aria-labelledby="label-room" data-calc="room">
+                <button type="button" aria-pressed="true" data-value="apartment">Квартира</button>
+                <button type="button" aria-pressed="false" data-value="office">Офис</button>
+                <button type="button" aria-pressed="false" data-value="cottage">Дом</button>
+              </div>
+            </div>
+            <div class="field">
+              <label id="label-service">Услуга</label>
+              <div class="seg" role="group" aria-labelledby="label-service" data-calc="service">
+                <button type="button" aria-pressed="false" data-value="regular">Регулярная</button>
+                <button type="button" aria-pressed="true" data-value="general">Генеральная</button>
+                <button type="button" aria-pressed="false" data-value="post">После ремонта</button>
+              </div>
+            </div>
+            <div class="field">
+              <label for="area">Площадь, м²</label>
+              <input class="input num" id="area" name="area" type="number" min="20" max="1000" value="70" inputmode="numeric" data-od-id="calc-area" />
+            </div>
+          </div>
+          <div class="calc-result">
+            <div>
+              <div class="calc-price" data-od-id="calc-price"><small>Предварительно от</small><span id="calc-total" class="num">11 200 ₽</span></div>
+              <p class="calc-note">Мойка окон, фасадов и химчистка — отдельным расчётом. Не оферта.</p>
+            </div>
+            <button type="button" class="btn btn-primary" data-open-modal="precise" data-od-id="calc-precise">Точный расчёт</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-tight stats-band" data-od-id="stats">
+      <div class="container stats-grid">
+        <div class="stat" data-od-id="stat-1">
+          <div class="stat-num num" data-count="5000" data-suffix="+" data-group="true">0</div>
+          <p class="stat-label">выполненных уборок в Москве и области</p>
+        </div>
+        <div class="stat" data-od-id="stat-2">
+          <div class="stat-num num" data-count="2" data-suffix=" ч">0</div>
+          <p class="stat-label">средний выезд бригады после заявки</p>
+        </div>
+        <div class="stat" data-od-id="stat-3">
+          <div class="stat-num num" data-count="100" data-suffix="%">0</div>
+          <p class="stat-label">собственные средства и инвентарь</p>
+        </div>
+        <div class="stat" data-od-id="stat-4">
+          <div class="stat-num num" data-count="0" data-suffix="">0</div>
+          <p class="stat-label">скрытых доплат — цена фиксируется заранее</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section band-surface" id="types" data-od-id="types">
+      <div class="container">
+        <div class="section-head">
+          <h2>Шесть видов клининга — от регулярной уборки до мойки фасадов</h2>
+        </div>
+        <div class="slider" data-slider data-autoplay="3000" data-od-id="types-slider">
+          <div class="slider-viewport">
+            <div class="slider-track" data-slider-track>
+              <article class="service-card" data-od-id="type-regular">
+                <img class="service-card-img" src="images/clean-regular.jpg" alt="Регулярная уборка" width="400" height="240" loading="lazy" />
+                <div class="service-card-body">
+                  <h3>Регулярная уборка</h3>
+                  <p class="price num">от 90 ₽/м²</p>
+                  <p>Поддержание чистоты: пыль, полы, кухня и санузел по графику.</p>
+                  <button type="button" class="btn btn-ghost btn-arrow" data-open-modal="type-regular">Подробнее</button>
+                </div>
+              </article>
+              <article class="service-card" data-od-id="type-general">
+                <img class="service-card-img" src="images/clean-general.jpg" alt="Генеральная уборка" width="400" height="240" loading="lazy" />
+                <div class="service-card-body">
+                  <h3>Генеральная уборка</h3>
+                  <p class="price num">от 160 ₽/м²</p>
+                  <p>Глубокая чистка всех зон: техника, плинтусы, санузлы до блеска.</p>
+                  <button type="button" class="btn btn-ghost btn-arrow" data-open-modal="type-general">Подробнее</button>
+                </div>
+              </article>
+              <article class="service-card" data-od-id="type-windows">
+                <img class="service-card-img" src="images/clean-windows-pro.png" alt="Мойка окон" width="400" height="240" loading="lazy" />
+                <div class="service-card-body">
+                  <h3>Мойка окон</h3>
+                  <p class="price num">от 350 ₽/створка</p>
+                  <p>Рамы, стёкла, подоконники и сетки без разводов.</p>
+                  <button type="button" class="btn btn-ghost btn-arrow" data-open-modal="type-windows">Подробнее</button>
+                </div>
+              </article>
+              <article class="service-card" data-od-id="type-post">
+                <img class="service-card-img" src="images/clean-post-repair.jpg" alt="Мойка остекления после ремонта" width="400" height="240" loading="lazy" />
+                <div class="service-card-body">
+                  <h3>Мойка остекления после ремонта</h3>
+                  <p class="price num">от 450 ₽/м² стекла</p>
+                  <p>Снятие пыли, скотча, краски и затирки со стёкол и рам.</p>
+                  <button type="button" class="btn btn-ghost btn-arrow" data-open-modal="type-post">Подробнее</button>
+                </div>
+              </article>
+              <article class="service-card" data-od-id="type-facade">
+                <img class="service-card-img" src="images/clean-facade.jpg" alt="Мойка фасадов" width="400" height="240" loading="lazy" />
+                <div class="service-card-body">
+                  <h3>Мойка фасадов</h3>
+                  <p class="price num">от 80 ₽/м²</p>
+                  <p>Высотные остекления БЦ, ТЦ и жилых комплексов.</p>
+                  <button type="button" class="btn btn-ghost btn-arrow" data-open-modal="type-facade">Подробнее</button>
+                </div>
+              </article>
+              <article class="service-card" data-od-id="type-chem">
+                <img class="service-card-img" src="images/clean-upholstery.png" alt="Химчистка мебели и ковров" width="400" height="240" loading="lazy" />
+                <div class="service-card-body">
+                  <h3>Химчистка мебели и ковров</h3>
+                  <p class="price num">от 450 ₽/м²</p>
+                  <p>Диваны, кресла, матрасы и ковролин: пятна и запахи.</p>
+                  <button type="button" class="btn btn-ghost btn-arrow" data-open-modal="type-chem">Подробнее</button>
+                </div>
+              </article>
+            </div>
+          </div>
+          <div class="slider-dots" data-slider-dots aria-label="Навигация по услугам"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section band-soft" id="prices" data-od-id="prices">
+      <div class="container">
+        <div class="section-head">
+          <h2>Ориентиры по стоимости услуг</h2>
+          <p class="lead">На узких экранах таблицу можно листать горизонтально.</p>
+        </div>
+        <div class="table-scroll" tabindex="0" aria-label="Таблица цен, горизонтальная прокрутка">
+          <table class="ds-table" data-od-id="prices-table">
+            <thead>
+              <tr>
+                <th>Услуга</th>
+                <th class="num-col">Квартира</th>
+                <th class="num-col">Офис</th>
+                <th class="num-col">Дом / коттедж</th>
+                <th class="num-col">Ед. измерения</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Регулярная уборка</td>
+                <td class="num-col num">от 90 ₽</td>
+                <td class="num-col num">от 70 ₽</td>
+                <td class="num-col num">от 100 ₽</td>
+                <td class="num-col">м²</td>
+              </tr>
+              <tr>
+                <td>Генеральная уборка</td>
+                <td class="num-col num">от 160 ₽</td>
+                <td class="num-col num">от 140 ₽</td>
+                <td class="num-col num">от 180 ₽</td>
+                <td class="num-col">м²</td>
+              </tr>
+              <tr>
+                <td>Уборка после ремонта</td>
+                <td class="num-col num">от 220 ₽</td>
+                <td class="num-col num">от 200 ₽</td>
+                <td class="num-col num">от 240 ₽</td>
+                <td class="num-col">м²</td>
+              </tr>
+              <tr>
+                <td>Мойка окон</td>
+                <td class="num-col num">от 350 ₽</td>
+                <td class="num-col num">от 320 ₽</td>
+                <td class="num-col num">от 380 ₽</td>
+                <td class="num-col">створка</td>
+              </tr>
+              <tr>
+                <td>Остекление после ремонта</td>
+                <td class="num-col num">от 450 ₽</td>
+                <td class="num-col num">от 420 ₽</td>
+                <td class="num-col num">от 480 ₽</td>
+                <td class="num-col">м² стекла</td>
+              </tr>
+              <tr>
+                <td>Мойка фасадов</td>
+                <td class="num-col num">—</td>
+                <td class="num-col num">от 80 ₽</td>
+                <td class="num-col num">от 90 ₽</td>
+                <td class="num-col">м²</td>
+              </tr>
+              <tr>
+                <td>Химчистка мебели / ковров</td>
+                <td class="num-col num">от 450 ₽</td>
+                <td class="num-col num">от 400 ₽</td>
+                <td class="num-col num">от 450 ₽</td>
+                <td class="num-col">м²</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="table-note">Итоговая сумма зависит от загрязнения, этажности и доступа. Точный расчёт — после фото или короткого осмотра.</p>
+      </div>
+    </section>
+
+    <section class="section section-photo band-surface" id="works" data-od-id="services">
+      <div class="container">
+        <div class="section-head">
+          <h2>Четыре шага от заявки до чистого объекта</h2>
+        </div>
+        <div class="slider slider-until-desktop" data-slider data-autoplay="3000" data-desktop-static="921" data-od-id="steps">
+          <div class="slider-viewport">
+            <div class="slider-track steps-track" data-slider-track>
+              <article class="step-card">
+                <div class="step-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.35 1.9.67 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.32 1.85.54 2.81.67A2 2 0 0 1 22 16.92z"/></svg>
+                </div>
+                <h3>Заявка</h3>
+                <p>Звонок, форма или мессенджер — уточняем тип объекта и задачу.</p>
+              </article>
+              <article class="step-card">
+                <div class="step-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 7h8M8 11h8M8 15h5"/></svg>
+                </div>
+                <h3>Расчёт</h3>
+                <p>Фиксируем объём и цену. При необходимости — выезд замерщика.</p>
+              </article>
+              <article class="step-card">
+                <div class="step-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M3 20h18M7 16l3-8 3 5 2-3 3 6"/><circle cx="7" cy="8" r="1.5" fill="currentColor" stroke="none"/></svg>
+                </div>
+                <h3>Уборка</h3>
+                <p>Бригада приезжает со своим инвентарём и безопасной химией.</p>
+              </article>
+              <article class="step-card">
+                <div class="step-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+                </div>
+                <h3>Приёмка</h3>
+                <p>Проходите объект вместе с бригадиром, оплата после результата.</p>
+              </article>
+            </div>
+          </div>
+          <div class="slider-dots" data-slider-dots aria-label="Навигация по шагам"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section band-soft" id="portfolio" data-od-id="portfolio">
+      <div class="container">
+        <div class="section-head">
+          <h2>Наши работы</h2>
+          <p class="lead">Тяните разделитель, чтобы сравнить результат уборки.</p>
+        </div>
+        <div class="case-grid">
+          <article class="case" data-od-id="case-1">
+            <div class="ba" data-ba data-od-id="ba-1">
+              <div class="ba-layer ba-before" style="background-image:url('images/ba-before-bath.png')"></div>
+              <div class="ba-layer ba-after" data-ba-after style="background-image:url('images/ba-after-living.png')"></div>
+              <span class="ba-label ba-label-before">До</span>
+              <span class="ba-label ba-label-after">После</span>
+              <input class="ba-range" type="range" min="5" max="95" value="50" aria-label="Сравнение до и после, кейс 1" />
+            </div>
+            <div class="case-meta">
+              <h3>Генеральная уборка, Реутов</h3>
+              <p>Квартира 52 м² после долгого проживания: кухня, санузел, полы и техника внутри.</p>
+              <dl class="case-facts">
+                <div><dt>Площадь</dt><dd class="num">52 м²</dd></div>
+                <div><dt>Срок</dt><dd class="num">5 ч</dd></div>
+                <div><dt>Смета</dt><dd class="num">9 400 ₽</dd></div>
+              </dl>
+              <button type="button" class="btn btn-on-light" data-open-modal="precise">Запросить похожий расчёт</button>
+            </div>
+          </article>
+          <article class="case" data-od-id="case-2">
+            <div class="ba" data-ba data-od-id="ba-2">
+              <div class="ba-layer ba-before" style="background-image:url('images/ba-before-2.jpg')"></div>
+              <div class="ba-layer ba-after" data-ba-after style="background-image:url('images/ba-after-2.jpg')"></div>
+              <span class="ba-label ba-label-before">До</span>
+              <span class="ba-label ba-label-after">После</span>
+              <input class="ba-range" type="range" min="5" max="95" value="55" aria-label="Сравнение до и после, кейс 2" />
+            </div>
+            <div class="case-meta">
+              <h3>Офис после ремонта, Шелепиха</h3>
+              <p>Снятие строительной пыли, мойка остекления и финальная уборка open space 180 м².</p>
+              <dl class="case-facts">
+                <div><dt>Площадь</dt><dd class="num">180 м²</dd></div>
+                <div><dt>Срок</dt><dd class="num">1 день</dd></div>
+                <div><dt>Смета</dt><dd class="num">42 000 ₽</dd></div>
+              </dl>
+              <button type="button" class="btn btn-on-light" data-open-modal="precise">Запросить похожий расчёт</button>
+            </div>
+          </article>
+          <article class="case" data-od-id="case-3">
+            <div class="ba" data-ba data-od-id="ba-3">
+              <div class="ba-layer ba-before" style="background-image:url('images/ba-before-3.jpg')"></div>
+              <div class="ba-layer ba-after" data-ba-after style="background-image:url('images/ba-after-3.jpg')"></div>
+              <span class="ba-label ba-label-before">До</span>
+              <span class="ba-label ba-label-after">После</span>
+              <input class="ba-range" type="range" min="5" max="95" value="45" aria-label="Сравнение до и после, кейс 3" />
+            </div>
+            <div class="case-meta">
+              <h3>Химчистка мебели, ул. Полярная</h3>
+              <p>Диван и ковролин в гостиной: пятна, запахи, сушка на объекте.</p>
+              <dl class="case-facts">
+                <div><dt>Объём</dt><dd class="num">12 м²</dd></div>
+                <div><dt>Срок</dt><dd class="num">3 ч</dd></div>
+                <div><dt>Смета</dt><dd class="num">7 800 ₽</dd></div>
+              </dl>
+              <button type="button" class="btn btn-on-light" data-open-modal="precise">Запросить похожий расчёт</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-photo band-surface" id="reviews" data-od-id="reviews">
+      <div class="container">
+        <div class="section-head">
+          <h2>Что говорят клиенты</h2>
+        </div>
+        <div class="slider" data-slider data-autoplay="3000" data-od-id="reviews-slider">
+          <div class="slider-viewport">
+            <div class="slider-track" data-slider-track>
+              <article class="review" data-od-id="review-1">
+                <div class="review-shot">«Заказали генеральную перед сдачей квартиры. Приехали вовремя, кухню и ванную сделали идеально. Смета совпала с расчётом.»</div>
+                <div class="review-meta">
+                  <strong>Анна · WhatsApp</strong>
+                  <span class="meta">Реутов · 52 м²</span>
+                </div>
+              </article>
+              <article class="review" data-od-id="review-2">
+                <div class="review-shot">«Мойка окон после зимы — без разводов, сетки почистили отдельно. Удобно, что сами привезли стремянки.»</div>
+                <div class="review-meta">
+                  <strong>Дмитрий · Telegram</strong>
+                  <span class="meta">Шелепиха · офис</span>
+                </div>
+              </article>
+              <article class="review" data-od-id="review-3">
+                <div class="review-shot">«После ремонта остекление было в затирке и пыли. За день сняли всё, стёкла как новые. Рекомендую.»</div>
+                <div class="review-meta">
+                  <strong>Елена · WhatsApp</strong>
+                  <span class="meta">Полярная · 85 м²</span>
+                </div>
+              </article>
+              <article class="review" data-od-id="review-4">
+                <div class="review-shot">«Химчистка дивана — пятна ушли, запах свежий. Сушили на месте, мебель не увозили.»</div>
+                <div class="review-meta">
+                  <strong>Сергей · Telegram</strong>
+                  <span class="meta">Путилково · диван</span>
+                </div>
+              </article>
+            </div>
+          </div>
+          <div class="slider-dots" data-slider-dots aria-label="Навигация по отзывам"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section band-soft" id="faq" data-od-id="faq">
+      <div class="container">
+        <div class="section-head">
+          <h2>Частые вопросы</h2>
+        </div>
+        <div class="faq">
+          <div class="faq-item is-open" data-od-id="faq-1">
+            <button type="button" class="faq-q" aria-expanded="true">Нужно ли покупать средства и инвентарь?<span class="chev" aria-hidden="true">+</span></button>
+            <div class="faq-a">Нет. Бригада приезжает со своим оборудованием и профессиональной химией. Если нужны гипоаллергенные составы — укажите при заказе.</div>
+          </div>
+          <div class="faq-item" data-od-id="faq-2">
+            <button type="button" class="faq-q" aria-expanded="false">Можно ли зафиксировать цену до приезда?<span class="chev" aria-hidden="true">+</span></button>
+            <div class="faq-a">Да. По площади и фото даём фиксированную смету. Если на объекте объём сильно отличается — согласуем изменения до начала работ.</div>
+          </div>
+          <div class="faq-item" data-od-id="faq-3">
+            <button type="button" class="faq-q" aria-expanded="false">Работаете ли вы в выходные и вечером?<span class="chev" aria-hidden="true">+</span></button>
+            <div class="faq-a">Да. Выезжаем ежедневно с 8:00 до 22:00, в том числе в выходные. Для офисов доступны ночные слоты.</div>
+          </div>
+          <div class="faq-item" data-od-id="faq-4">
+            <button type="button" class="faq-q" aria-expanded="false">Что если результат не устроит?<span class="chev" aria-hidden="true">+</span></button>
+            <div class="faq-a">В течение 24 часов после уборки переделываем замечания бесплатно. Приёмка проходит вместе с бригадиром на объекте.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section band-surface" data-od-id="cta">
+      <div class="container">
+        <div class="cta-band">
+          <div>
+            <h2>Готовы к чистой квартире или офису?</h2>
+            <p>Оставьте заявку — пришлём смету в течение дня и согласуем удобное время выезда.</p>
+          </div>
+          <button type="button" class="btn btn-on-coral" data-open-modal="callback">Заказать звонок</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section band-soft" id="contacts" data-od-id="contacts">
+      <div class="container contacts-grid">
+        <div>
+          <h2>Заявка и выезд</h2>
+          <dl class="contact-list">
+            <div>
+              <dt>Телефон</dt>
+              <dd><a href="tel:+74951234567" data-od-id="contact-phone">+7 (495) 123-45-67</a></dd>
+            </div>
+            <div>
+              <dt>Почта</dt>
+              <dd><a href="mailto:hello@blesk.online" data-od-id="contact-email">hello@blesk.online</a></dd>
+            </div>
+            <div>
+              <dt>Адрес</dt>
+              <dd>Москва · выезд по городу и области</dd>
+            </div>
+            <div>
+              <dt>Режим</dt>
+              <dd>Пн–Вс, 8:00–22:00</dd>
+            </div>
+          </dl>
+          <div class="mt-lg">
+            <button type="button" class="btn btn-primary" data-open-modal="callback" data-od-id="contacts-callback">Заказать звонок</button>
+          </div>
+        </div>
+        <div class="map-ph" role="img" aria-label="Карта: плейсхолдер Яндекс.Карт" data-od-id="map">
+          Яндекс.Карты<br />плейсхолдер для встраивания
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pagefoot" data-od-id="footer">
+    <div class="container">
+      <a class="logo" href="#top">
+        <svg class="logo-mark" viewBox="0 0 32 32" aria-hidden="true">
+          <path fill="currentColor" d="M16 2.5 18.2 13.8 29.5 16 18.2 18.2 16 29.5 13.8 18.2 2.5 16l11.3-2.2z"/>
+          <circle cx="16" cy="16" r="3.2" fill="var(--primary, #cc785c)"/>
+        </svg>
+        Блеск
+      </a>
+      <div class="row-between">
+        <span>© 2026 Блеск · клининг и уборка</span>
+        <a href="#policy" data-open-modal="policy" data-od-id="footer-policy">Политика конфиденциальности</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="modal" id="modal-callback" role="dialog" aria-modal="true" aria-labelledby="callback-title" hidden>
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" data-close-modal aria-label="Закрыть">✕</button>
+      <h2 id="callback-title">Заказать звонок</h2>
+      <p class="lead">Оставьте телефон — перезвоним в течение рабочего дня.</p>
+      <form class="modal-form" data-form="callback" novalidate>
+        <div class="field">
+          <label for="cb-name">Имя</label>
+          <input class="input" id="cb-name" name="name" autocomplete="name" required />
+          <span class="field-error">Укажите имя</span>
+        </div>
+        <div class="field">
+          <label for="cb-phone">Телефон</label>
+          <input class="input" id="cb-phone" name="phone" type="tel" autocomplete="tel" placeholder="+7 (___) ___-__-__" required />
+          <span class="field-error">Укажите телефон</span>
+        </div>
+        <button type="submit" class="btn btn-primary btn-block">Жду звонка</button>
+        <p class="form-success" role="status">Заявка принята. Мы свяжемся с вами.</p>
+      </form>
+    </div>
+  </div>
+
+  <div class="modal" id="modal-precise" role="dialog" aria-modal="true" aria-labelledby="precise-title" hidden>
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" data-close-modal aria-label="Закрыть">✕</button>
+      <h2 id="precise-title">Точный расчёт</h2>
+      <p class="lead">Пришлём смету после короткого уточнения по объекту.</p>
+      <form class="modal-form" data-form="precise" novalidate>
+        <div class="field">
+          <label for="pr-name">Имя</label>
+          <input class="input" id="pr-name" name="name" required />
+          <span class="field-error">Укажите имя</span>
+        </div>
+        <div class="field">
+          <label for="pr-phone">Телефон</label>
+          <input class="input" id="pr-phone" name="phone" type="tel" required />
+          <span class="field-error">Укажите телефон</span>
+        </div>
+        <div class="field">
+          <label for="pr-area">Площадь, м²</label>
+          <input class="input num" id="pr-area" name="area" type="number" min="20" max="1000" />
+        </div>
+        <div class="field">
+          <label for="pr-note">Комментарий</label>
+          <textarea class="textarea" id="pr-note" name="note" placeholder="Тип уборки, этаж, нужны ли окна или химчистка"></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary btn-block">Отправить</button>
+        <p class="form-success" role="status">Заявка на точный расчёт отправлена.</p>
+      </form>
+    </div>
+  </div>
+
+  <div class="modal" id="modal-type" role="dialog" aria-modal="true" aria-labelledby="type-title" hidden>
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-dialog wide">
+      <button type="button" class="modal-close" data-close-modal aria-label="Закрыть">✕</button>
+      <h2 id="type-title">Вид услуги</h2>
+      <p class="lead" id="type-body"></p>
+      <ul class="work-list" id="type-list"></ul>
+      <div class="mt-lg">
+        <button type="button" class="btn btn-primary" data-close-modal data-open-modal="precise">Получить смету</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal" id="modal-policy" role="dialog" aria-modal="true" aria-labelledby="policy-title" hidden>
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" data-close-modal aria-label="Закрыть">✕</button>
+      <h2 id="policy-title">Политика конфиденциальности</h2>
+      <p class="lead">Обрабатываем имя и телефон только для связи по заявке. Не передаём данные третьим лицам без согласия, кроме случаев, предусмотренных законом.</p>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
